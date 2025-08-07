@@ -1,39 +1,57 @@
 {
-    "Fixed Costs": [
-        "Rent",
-        "Internet",
-        "Utils (AUM)",
-        "Gas and Electric (PG&E)",
-        "Mobile",
-        "Subscriptions"
-    ],
-    "Food": [
-        "Groceries/Household",
-        "Takeout",
-        "Dine out",
-        "Coffee"
-    ],
-    "Transportation": [
-        "Rental",
-        "Gas",
-        "Public (Muni, Caltrain)",
-        "Rideshare (Uber, Lyft)"
-    ],
-    "Entertainment": [
-        "Movie Theaters",
-        "Snacks",
-        "Others"
-    ],
-    "Wants": [
-        "Alcohol",
-        "Gifts",
-        "Road Trips",
-        "International Trips",
-        "Clothing",
-        "Fitness"
-    ],
-    "Misc": [
-        "Fines",
-        "Medical"
-    ]
+    "Fixed Costs": {
+        "budget": 2000,
+        "subcategories": [
+            "Rent",
+            "Internet",
+            "Utils (AUM)",
+            "Gas and Electric (PG&E)",
+            "Mobile",
+            "Subscriptions"
+        ]
+    },
+    "Food": {
+        "budget": 800,
+        "subcategories": [
+            "Groceries/Household",
+            "Takeout",
+            "Dine out",
+            "Coffee"
+        ]
+    },
+    "Transportation": {
+        "budget": 300,
+        "subcategories": [
+            "Rental",
+            "Gas",
+            "Public (Muni, Caltrain)",
+            "Rideshare (Uber, Lyft)"
+        ]
+    },
+    "Entertainment": {
+        "budget": 200,
+        "subcategories": [
+            "Movie Theaters",
+            "Snacks",
+            "Others"
+        ]
+    },
+    "Wants": {
+        "budget": 500,
+        "subcategories": [
+            "Alcohol",
+            "Gifts",
+            "Road Trips",
+            "International Trips",
+            "Clothing",
+            "Fitness"
+        ]
+    },
+    "Misc": {
+        "budget": 100,
+        "subcategories": [
+            "Fines",
+            "Medical"
+        ]
+    }
 }
